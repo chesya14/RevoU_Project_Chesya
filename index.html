@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Company</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="profile.html">Our Profile</a></li>
+        <li><a href="#contact">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="banner">
+    <div class="overlay"></div>
+    <div class="banner-text reveal">
+      <h2>Hi <span id="visitorName">Visitor</span>, welcome to our company</h2>
+      <p>We’re a small, passionate team building digital products that make work and life simpler.</p>
+      <a href="#about" class="btn learn-more">Learn More</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about reveal">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>We focus on creating technology that helps businesses grow with clarity, honesty, and smart design choices.</p>
+
+      <div class="vision-mission">
+        <div class="panel">
+          <h3>Vision</h3>
+          <p>Be a reliable digital partner that inspires innovation and growth.</p>
+        </div>
+        <div class="panel">
+          <h3>Mission</h3>
+          <p>To develop thoughtful, practical, and user-centered solutions for everyone we serve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFILE -->
+  <section id="profile" class="profile reveal">
+    <div class="container">
+      <center><h2>Our Team</h2></center>
+      <center><p class="small">Meet the people who make it all work</p></center>
+      
+      <div class="profile-intro">
+        <p>At Company, we pride ourselves on having a diverse and talented team that brings together years of experience across various industries. Our team is passionate about creating meaningful solutions that help businesses grow and thrive in the digital landscape.</p>
+      </div>
+
+      <div class="profile-cards">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&w=800&h=600&fit=crop" alt="Manager 1">
+          <h4>Manager 1</h4>
+          <p class="position">Chief Executive Officer</p>
+          <p class="bio">With over 15 years of leadership experience, Manager 1 drives our vision and strategy, ensuring we stay at the forefront of industry innovation.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=800&h=600&fit=crop" alt="Manager 2">
+          <h4>Manager 2</h4>
+          <p class="position">Head of Product</p>
+          <p class="bio">A seasoned product strategist focused on creating user-centered solutions that deliver real value and impact to our clients.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?q=80&w=800&h=600&fit=crop" alt="Manager 3">
+          <h4>Manager 3</h4>
+          <p class="position">Head of Operations</p>
+          <p class="bio">Ensures seamless project execution and operational excellence, managing our day-to-day processes with precision and care.</p>
+        </div>
+      </div>
+
+      <!-- Team Statistics -->
+      <div class="team-stats">
+        <h3>Our Team By The Numbers</h3>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h4>12+</h4>
+            <p>Talented Professionals</p>
+          </div>
+          <div class="stat-card">
+            <h4>8+</h4>
+            <p>Years of Experience</p>
+          </div>
+          <div class="stat-card">
+            <h4>30+</h4>
+            <p>Successful Projects</p>
+          </div>
+          <div class="stat-card">
+            <h4>98%</h4>
+            <p>Client Satisfaction</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills Section -->
+      <div class="skills-section">
+        <h3>Our Core Competencies</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <h4>UI/UX Design</h4>
+            <div class="skill-bar">
+              <div class="skill-level" style="width: 95%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <h4>Frontend Development</h4>
+            <div class="skill-bar">
+              <div class="skill-level" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <h4>Backend Development</h4>
+            <div class="skill-bar">
+              <div class="skill-level" style="width: 88%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <h4>Project Management</h4>
+            <div class="skill-bar">
+              <div class="skill-level" style="width: 92%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Link to Profile Page -->
+      <div class="profile-link">
+        <a href="profile.html" class="btn learn-more">View Full Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact reveal">
+    <div class="container">
+      <h2>Message Us</h2>
+      <form id="messageForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@mail.com" required />
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" placeholder="08xxxxxxxxxx" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write something..." required></textarea>
+
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+      <div id="result" class="result"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Company | Created by <strong>Chesya Kinanti</strong> — 
+      <a href="mailto:chesyak88@gmail.com">chesyak88@gmail.com</a>
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

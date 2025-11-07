@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Profile — Our Company</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Additional styles for profile page specific elements */
+    .photo-banner {
+      height: 300px;
+      background: url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1600') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      color: #fff;
+      margin-bottom: 2rem;
+    }
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.5);
+    }
+    .banner-text {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      padding: 1rem;
+    }
+    .banner-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .about, .team {
+      padding: 3rem 1rem;
+      background: #fff;
+      text-align: center;
+    }
+    .vm-grid {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .vm {
+      background: #f1f5f9;
+      padding: 1rem;
+      border-radius: 10px;
+      max-width: 320px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .team-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+    .member {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+    .member:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+    .avatar {
+      width: 120px;
+      height: 120px;
+      background: #38bdf8;
+      border-radius: 50%;
+      margin: 0 auto 1rem;
+    }
+    .site-footer {
+      background: #0f172a;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    .site-footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Company</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="profile.html" class="active">Our Profile</a></li>
+        <li><a href="index.html#contact">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="photo-banner">
+      <div class="overlay"></div>
+      <div class="banner-text">
+        <h1>Our Company Profile</h1>
+        <p class="small">Learn more about our company's mission, vision, and talented team members</p>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="container">
+        <h2>About The Company</h2>
+        <p>At Company, we are dedicated to creating impactful solutions that help businesses thrive in the digital age. Founded in 2020, we've grown from a small startup to a team of passionate professionals committed to excellence, innovation, and client satisfaction.</p>
+        <p>Our core values drive everything we do, from our approach to project development to how we interact with our clients and each other. We believe in transparency, quality, and sustainable growth.</p>
+
+        <div class="vision-mission">
+          <div class="panel">
+            <h3>Vision</h3>
+            <p>To become the leading digital transformation partner that empowers businesses to achieve their full potential through innovative technology solutions.</p>
+          </div>
+          <div class="panel">
+            <h3>Mission</h3>
+            <ul>
+              <li>Deliver exceptional software solutions that exceed client expectations</li>
+              <li>Build sustainable, long-term partnerships based on trust and value</li>
+              <li>Foster a culture of continuous learning and innovation</li>
+              <li>Contribute positively to the communities we serve</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="company-stats">
+          <h3>Company Milestones</h3>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <h4>5+</h4>
+              <p>Years of Experience</p>
+            </div>
+            <div class="stat-card">
+              <h4>100+</h4>
+              <p>Happy Clients</p>
+            </div>
+            <div class="stat-card">
+              <h4>150+</h4>
+              <p>Projects Delivered</p>
+            </div>
+            <div class="stat-card">
+              <h4>98%</h4>
+              <p>Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="services">
+          <h3>Our Core Services</h3>
+          <div class="services-grid">
+            <div class="service-card">
+              <h4>Web Development</h4>
+              <p>Custom web applications built with modern technologies to solve your business challenges.</p>
+            </div>
+            <div class="service-card">
+              <h4>UI/UX Design</h4>
+              <p>Intuitive and engaging user experiences that convert visitors into customers.</p>
+            </div>
+            <div class="service-card">
+              <h4>Mobile Solutions</h4>
+              <p>Cross-platform mobile applications that work seamlessly on all devices.</p>
+            </div>
+            <div class="service-card">
+              <h4>Consulting</h4>
+              <p>Strategic advice to help you navigate the digital landscape and make informed decisions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team">
+      <div class="container">
+        <h2>Our Leadership Team</h2>
+        <p class="small">Meet the experienced professionals leading our company forward</p>
+        <div class="team-grid">
+          <article class="member">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&h=200&fit=crop&crop=face" alt="John Smith" class="avatar-img">
+            <h4>John Smith</h4>
+            <p class="small position-title">Chief Executive Officer</p>
+            <p class="bio">Over 15 years of leadership experience in tech. Visionary focused on creating sustainable growth and innovation.</p>
+          </article>
+          <article class="member">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=200&h=200&fit=crop&crop=face" alt="Sarah Johnson" class="avatar-img">
+            <h4>Sarah Johnson</h4>
+            <p class="small position-title">Chief Technology Officer</p>
+            <p class="bio">Technology expert with deep knowledge in cloud architecture and scalable systems design.</p>
+          </article>
+          <article class="member">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=200&h=200&fit=crop&crop=face" alt="Michael Chen" class="avatar-img">
+            <h4>Michael Chen</h4>
+            <p class="small position-title">Head of Product</p>
+            <p class="bio">Product strategist focused on creating user-centered solutions that deliver real business value.</p>
+          </article>
+          <article class="member">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&h=200&fit=crop&crop=face" alt="Emily Rodriguez" class="avatar-img">
+            <h4>Emily Rodriguez</h4>
+            <p class="small position-title">Head of Operations</p>
+            <p class="bio">Ensures seamless project execution and operational excellence across all our initiatives.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 Company | Created by <strong>Chesya Kinanti</strong> —
+          <a href="mailto:chesyak88@gmail.com">chesyak88@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
